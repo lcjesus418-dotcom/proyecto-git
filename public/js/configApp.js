@@ -82,7 +82,7 @@ const OPCIONES_ASESOR_DESCUENTOS = [
   'Ramos Espinoza Carlos Daniel','Sanchez Trejo Israel','Silva Mendoza Jeremy',
   'Vertiz Montejo Kimberly Monica','Choque Portocarrero Yeremy Katyuska','Romero Díaz Amy Alondra',
   'Rengifo Ferreñan Cadith Aracelly','Díaz Prada Flavio Josué','Cruz Díaz Jhonatan Angel',
-  'Ibáñez Mendoza Karen Maite','Obando Quiroga Maria Alondra','Ancho Sanchez María Victoria','Lucero Carrillo Jesus Maria'
+  'Ibáñez Mendoza Karen Maite','Obando Quiroga Maria Alondra','Ancho Sanchez María Victoria','Lucero Carillo Jesús Maria'
 ];
 
 /* ── Renderizar la sección de Configuración ────────────── */
